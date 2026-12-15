@@ -1,0 +1,11 @@
+﻿Linear solver
+Point grid and layout
+Circle rasterization
+  mock-up circle: 36 points, inner 5.73482, outer 6.68193
+  5000 random circles (212 checked for connectivity), 0 failures
+  20000 interior circles (r 0.5..8.5) checked for 8-connectivity, 0 failures
+Circle fitting
+  noisy arc: algebraic r=6.23513 rms=0.0525736, geometric r=6.35523 rms=0.0520518 (6 steps), true r=6.4
+  nearly collinear (0,0),(10,0),(19,1): r=86.1452
+
+187821 / 187821 checks passed

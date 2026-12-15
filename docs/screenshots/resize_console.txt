@@ -1,0 +1,1 @@
+Circle center (12.5087, 8.4298) radius 6.1788 [grid units]: 36 points, inner radius 5.7114, outer radius 6.6639

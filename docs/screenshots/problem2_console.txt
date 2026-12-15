@@ -1,0 +1,7 @@
+2 points selected: Select at least 3 distinct points to fit a circle.
+4 points selected: The selected points are collinear: no circle fits them.
+8 points selected: center (9.0000, 9.0000), radius 5.0000, RMS error 0.0000 [grid units], 0 refinement steps
+7 points selected: center (9.0000, 9.0000), radius 5.0000, RMS error 0.0000 [grid units], 0 refinement steps
+6 points selected: center (10.3162, 9.2150), radius 7.0034, RMS error 0.2333 [grid units], 7 refinement steps
+6 points selected: center (10.3162, 9.2150), radius 7.0034, RMS error 0.2333 [grid units], 7 refinement steps
+0 points selected: Select at least 3 distinct points to fit a circle.

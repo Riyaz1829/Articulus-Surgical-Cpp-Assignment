@@ -1,0 +1,7 @@
+Circle center (12.5087, 8.4298) radius 6.1788 [grid units]: 36 points, inner radius 5.7114, outer radius 6.6639
+Circle center (6.2894, 6.6125) radius 1.4135 [grid units]: 8 points, inner radius 1.3464, outer radius 1.8169
+Circle center (9.5202, 9.5202) radius 12.4788 [grid units]: 14 points, inner radius 12.1004, outer radius 12.7761
+Circle center (0.3125, 10.2067) radius 4.6038 [grid units]: 15 points, inner radius 4.1517, outer radius 5.0188
+Circle center (7.2990, 4.5933) radius 0.0000 [grid units]: no representative grid points.
+Circle center (4.4317, 4.5125) radius 0.2019 [grid units]: no representative grid points.
+Circle center (9.6817, 9.1971) radius 5.0077 [grid units]: 29 points, inner radius 4.6272, outer radius 5.4624

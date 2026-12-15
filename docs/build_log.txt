@@ -1,0 +1,10 @@
+﻿Debug|x86 rebuild: exit 0, 0 warnings, 0 errors
+Tests.vcxproj -> bin\Debug\Tests.exe
+Problem2.vcxproj -> bin\Debug\Problem2.exe
+Problem1.vcxproj -> bin\Debug\Problem1.exe
+Release|x86 rebuild: exit 0, 0 warnings, 0 errors
+Tests.vcxproj -> bin\Release\Tests.exe
+Problem2.vcxproj -> bin\Release\Problem2.exe
+Problem1.vcxproj -> bin\Release\Problem1.exe
+MSVC toolset: 14.44.35207 (v143), Windows SDK: 10.0.26100.0, MSBuild 17.14.60.43110
+
